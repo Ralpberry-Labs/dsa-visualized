@@ -1,0 +1,6 @@
+title: "DSA Visualized: Data Structures and Algorithms Explained with Diagrams and Step-by-Step Traces"
+description: "DSA Visualized: data structures and algorithms explained with Mermaid diagrams, step-by-step trace tables and tested Python code. 33 topics: trees, heaps, graphs, Dijkstra, union-find, sorting, segment tree, KMP, LRU cache and dynamic programming."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
